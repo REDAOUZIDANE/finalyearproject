@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=WMS DOUNITEX
+Comment=Stock Management System
+Exec=/home/reda/Documents/WMS/WMS DOUNITEX/dist/WMS_DOUNITEX/WMS_DOUNITEX
+Icon=/home/reda/Documents/WMS/WMS DOUNITEX/frontend/public/favicon.ico
+Terminal=true
+Categories=Office;Business;
